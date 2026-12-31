@@ -1,0 +1,8 @@
+name=TeamBanana Mod Dev Toolkit
+id=TeamBananaDevToolkit
+description=For people who make mods: one click from the main menu into a new test world, with the rules, place and character you set, or random ones. No logos, no opening text, no survival guide. Press Home in the game to move the time forward. Settings: Options > Mods.
+author=Stephen Zhang
+poster=poster.png
+icon=icon.png
+versionMin=42.23.0
+modversion=0.1.0
