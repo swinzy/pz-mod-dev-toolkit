@@ -9,6 +9,10 @@
   <img src="preview.png" alt="TeamBanana Mod Dev Toolkit" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866962024"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊: 订阅"></a>
+</p>
+
 ## 从主菜单点一下，直接进新的测试世界。给做模组的人用。
 
 点**单机模式**，游戏会自己走完所有界面：不放开头标志，不用选模式，不用捏人，也没有开场文字。进游戏后，还有一个窗口可以把时间往后调。
@@ -71,6 +75,8 @@
 - 适用于 Build 42（42.23.0 或更新）。只用 Lua。
 - 主要为单人游戏设计。在服务器上用，服务器和每个玩家都要装；目前只在服务器上试过时间窗口。
 - 游戏内支持英文和简体中文。游戏自带的字体缺一些简体字，所以有些字显示不出来。
+- [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866962024)
+- 创意工坊 ID：`3866962024`
 - 模组 ID：`TeamBananaDevToolkit`
 
 ## 相关项目

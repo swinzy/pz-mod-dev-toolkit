@@ -1,4 +1,5 @@
 version=1
+id=3866962024
 title=TeamBanana Mod Dev Toolkit
 description=[h1]One click from the main menu into a new test world. For people who make mods.[/h1]
 description=Click Solo, and the game goes through every screen by itself: no logos, no rules to pick, no character to make, no opening text. A window in the game moves the time forward.

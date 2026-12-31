@@ -9,6 +9,10 @@
   <img src="preview.png" alt="TeamBanana Mod Dev Toolkit" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866962024"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
+</p>
+
 ## One click from the main menu into a new test world. For people who make mods.
 
 Click **Solo**, and the game goes through every screen by itself: no logos, no rules to pick, no character to make, no opening text. A window in the game moves the time forward.
@@ -71,6 +75,8 @@ The settings are under **Options > Mods**. A save has its own list of mods: to u
 - For Build 42 (42.23.0 or newer). Lua only.
 - Made for single player. On a server, the server and every player need the mod. Only the time window has been tried there.
 - In the game: English and Simplified Chinese. Some Chinese characters are missing in the game's own font.
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866962024)
+- Workshop ID: `3866962024`
 - Mod ID: `TeamBananaDevToolkit`
 
 ## See also
